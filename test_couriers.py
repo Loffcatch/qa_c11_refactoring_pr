@@ -8,7 +8,8 @@ from api_client import CourierAPIClient
 
 @pytest.fixture
 def client():
-    return CourierAPIClient
+    return CourierAPIClient ( base_url="http://127.0.0.1:5001/api",
+        auth_token="test_token_123")
 
 @pytest.fixture
 def new_courier_data():
